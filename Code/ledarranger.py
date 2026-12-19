@@ -98,6 +98,8 @@ def arrange(ROW_SPACING=1.0, COLUMN_SPACING=1.0,
                 f"row={row}, col={col}, "
                 f"x={x}, y={y}"
             )
-
+            led.SetOrientation(
+                pcbnew.EDA_ANGLE(90, pcbnew.DEGREES_T)
+            )
     pcbnew.Refresh()
     print("Successfully positioned D1-D52.")

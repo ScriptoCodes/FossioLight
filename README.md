@@ -2,7 +2,7 @@
 ## Overview
 The FossioLight is a low power electronic LED watch. The watch's main body comes from a hollowed out Fossil Nate Stainless Steel JR1492. The FossioLight's dial is a black PCB.
 ## Why?
-Like most of my projects this idea randomly formulated in my head. I really need a watch and I always loved the look of old money metal watches, but at the same time I kinda struggle to read analog dials. I also at around the same time was watching some videos about nixie tube displays and thought they looked sick. Unfourtenalty, nixie tubes are expensive and hard to intergrate into compact pcbs. So I choose to settle for a led matrix for the same retro tech look.
+Like most of my projects, this idea randomly formed in my head. I really need a watch, and I always loved the look of old money metal watches, but at the same time I kinda struggle to read analog dials. I also, at around the same time, was watching some videos about nixie tube displays and thought they looked sick. Unfortunately, nixie tubes are expensive and hard to integrate into compact PCBs. So I chose to settle for an LED matrix for the same retro tech look.
 ## Architecture
 ### Board and LEDs
 This watch needs to be able to run for long periods of time without charging. I am fairly new to low power and embedded programming, so I choose the ATtiny1616 as the board. The ATtiny1616 is more beginner friendly than a fancy STM and can be coded with Arduino. To control the LEDs I choose to use Charieplexing. Charlieplexing is nice because it allows direct LED control without a dedicated driver ic, uses few components, and takes up minimal space. 

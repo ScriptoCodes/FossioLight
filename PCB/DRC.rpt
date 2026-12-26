@@ -1,0 +1,206 @@
+** Drc report for sorenianwatch.kicad_pcb **
+** Created on 2026-12-24T14:21:39 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 39 DRC violations **
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0993 mm)
+    Rule: board setup constraints hole; error
+    @(190.4988 mm, 89.0663 mm): Pad 1 [/PC3] of SW4 on B.Cu
+    @(191.7282 mm, 88.7368 mm): NPTH pad of SW4
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0993 mm)
+    Rule: board setup constraints hole; error
+    @(189.2738 mm, 91.1880 mm): Pad 1 [/PC3] of SW4 on B.Cu
+    @(189.6032 mm, 92.4175 mm): NPTH pad of SW4
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1500 mm)
+    Rule: board setup constraints hole; error
+    @(190.6500 mm, 92.7043 mm): Pad MP [<no net>] of SW4 on B.Cu
+    @(189.6032 mm, 92.4175 mm): NPTH pad of SW4
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1500 mm)
+    Rule: board setup constraints hole; error
+    @(192.5000 mm, 89.5000 mm): Pad MP [<no net>] of SW4 on B.Cu
+    @(191.7282 mm, 88.7368 mm): NPTH pad of SW4
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0993 mm)
+    Rule: board setup constraints hole; error
+    @(190.8331 mm, 73.1380 mm): Pad 1 [/PC0] of SW1 on B.Cu
+    @(192.0625 mm, 73.4675 mm): NPTH pad of SW1
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1500 mm)
+    Rule: board setup constraints hole; error
+    @(192.8343 mm, 72.7043 mm): Pad MP [<no net>] of SW1 on B.Cu
+    @(192.0625 mm, 73.4675 mm): NPTH pad of SW1
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0993 mm)
+    Rule: board setup constraints hole; error
+    @(189.6081 mm, 71.0163 mm): Pad 1 [/PC0] of SW1 on B.Cu
+    @(189.9375 mm, 69.7868 mm): NPTH pad of SW1
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0993 mm)
+    Rule: board setup constraints hole; error
+    @(158.6669 mm, 73.0109 mm): Pad 1 [/PC1] of SW2 on B.Cu
+    @(157.4375 mm, 73.3403 mm): NPTH pad of SW2
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1500 mm)
+    Rule: board setup constraints hole; error
+    @(156.6657 mm, 72.5771 mm): Pad MP [<no net>] of SW2 on B.Cu
+    @(157.4375 mm, 73.3403 mm): NPTH pad of SW2
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0993 mm)
+    Rule: board setup constraints hole; error
+    @(159.8919 mm, 70.8891 mm): Pad 1 [/PC1] of SW2 on B.Cu
+    @(159.5625 mm, 69.6597 mm): NPTH pad of SW2
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1500 mm)
+    Rule: board setup constraints hole; error
+    @(190.9843 mm, 69.5000 mm): Pad MP [<no net>] of SW1 on B.Cu
+    @(189.9375 mm, 69.7868 mm): NPTH pad of SW1
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1500 mm)
+    Rule: board setup constraints hole; error
+    @(158.5157 mm, 69.3729 mm): Pad MP [<no net>] of SW2 on B.Cu
+    @(159.5625 mm, 69.6597 mm): NPTH pad of SW2
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0993 mm)
+    Rule: board setup constraints hole; error
+    @(160.2262 mm, 91.1880 mm): Pad 1 [/PC2] of SW3 on B.Cu
+    @(159.8968 mm, 92.4175 mm): NPTH pad of SW3
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1500 mm)
+    Rule: board setup constraints hole; error
+    @(158.8500 mm, 92.7043 mm): Pad MP [<no net>] of SW3 on B.Cu
+    @(159.8968 mm, 92.4175 mm): NPTH pad of SW3
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0993 mm)
+    Rule: board setup constraints hole; error
+    @(159.0012 mm, 89.0663 mm): Pad 1 [/PC2] of SW3 on B.Cu
+    @(157.7718 mm, 88.7368 mm): NPTH pad of SW3
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1500 mm)
+    Rule: board setup constraints hole; error
+    @(157.0000 mm, 89.5000 mm): Pad MP [<no net>] of SW3 on B.Cu
+    @(157.7718 mm, 88.7368 mm): NPTH pad of SW3
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.0000 mm)
+    Rule: board setup constraints edge; error
+    @(175.0000 mm, 81.0000 mm): Circle on Edge.Cuts
+    @(190.9843 mm, 69.5000 mm): Pad MP [<no net>] of SW1 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.0000 mm)
+    Rule: board setup constraints edge; error
+    @(175.0000 mm, 81.0000 mm): Circle on Edge.Cuts
+    @(192.8343 mm, 72.7043 mm): Pad MP [<no net>] of SW1 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.0000 mm)
+    Rule: board setup constraints edge; error
+    @(175.0000 mm, 81.0000 mm): Circle on Edge.Cuts
+    @(190.6500 mm, 92.7043 mm): Pad MP [<no net>] of SW4 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.0000 mm)
+    Rule: board setup constraints edge; error
+    @(175.0000 mm, 81.0000 mm): Circle on Edge.Cuts
+    @(156.6657 mm, 72.5771 mm): Pad MP [<no net>] of SW2 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.0000 mm)
+    Rule: board setup constraints edge; error
+    @(175.0000 mm, 81.0000 mm): Circle on Edge.Cuts
+    @(158.5157 mm, 69.3729 mm): Pad MP [<no net>] of SW2 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.0000 mm)
+    Rule: board setup constraints edge; error
+    @(175.0000 mm, 81.0000 mm): Circle on Edge.Cuts
+    @(158.8500 mm, 92.7043 mm): Pad MP [<no net>] of SW3 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.0000 mm)
+    Rule: board setup constraints edge; error
+    @(175.0000 mm, 81.0000 mm): Circle on Edge.Cuts
+    @(157.0000 mm, 89.5000 mm): Pad MP [<no net>] of SW3 on B.Cu
+[text_thickness]: Text thickness out of range (TrueType font characters with insufficient stroke weight)
+    Rule: board setup constraints silk text thickness; warning
+    @(171.0000 mm, 97.0000 mm): PCB text 'TIMER' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7500 mm)
+    Rule: board setup constraints silk text height; warning
+    @(171.0000 mm, 97.0000 mm): PCB text 'TIMER' on F.Silkscreen
+[text_thickness]: Text thickness out of range (TrueType font characters with insufficient stroke weight)
+    Rule: board setup constraints silk text thickness; warning
+    @(175.7500 mm, 97.0000 mm): PCB text 'OFFSET' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7500 mm)
+    Rule: board setup constraints silk text height; warning
+    @(175.7500 mm, 97.0000 mm): PCB text 'OFFSET' on F.Silkscreen
+[text_thickness]: Text thickness out of range (TrueType font characters with insufficient stroke weight)
+    Rule: board setup constraints silk text thickness; warning
+    @(165.7500 mm, 68.2500 mm): PCB text 'FOSIO LIGHT' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7500 mm)
+    Rule: board setup constraints silk text height; warning
+    @(165.7500 mm, 68.2500 mm): PCB text 'FOSIO LIGHT' on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(175.0000 mm, 81.0000 mm): Circle on F.Silkscreen
+    @(191.7282 mm, 88.7368 mm): NPTH pad of SW4
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(175.0000 mm, 81.0000 mm): Circle on F.Silkscreen
+    @(189.6032 mm, 92.4175 mm): NPTH pad of SW4
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(175.0000 mm, 81.0000 mm): Circle on F.Silkscreen
+    @(157.4375 mm, 73.3403 mm): NPTH pad of SW2
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(175.0000 mm, 81.0000 mm): Circle on F.Silkscreen
+    @(159.5625 mm, 69.6597 mm): NPTH pad of SW2
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(175.0000 mm, 81.0000 mm): Circle on F.Silkscreen
+    @(159.8968 mm, 92.4175 mm): NPTH pad of SW3
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(175.0000 mm, 81.0000 mm): Circle on F.Silkscreen
+    @(157.7718 mm, 88.7368 mm): NPTH pad of SW3
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(175.0000 mm, 81.0000 mm): Circle on F.Silkscreen
+    @(192.0625 mm, 73.4675 mm): NPTH pad of SW1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(175.0000 mm, 81.0000 mm): Circle on F.Silkscreen
+    @(189.9375 mm, 69.7868 mm): NPTH pad of SW1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(175.0000 mm, 81.0000 mm): Circle on F.Silkscreen
+    @(157.4375 mm, 73.3403 mm): NPTH pad of SW2
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(175.0000 mm, 81.0000 mm): Circle on F.Silkscreen
+    @(159.5625 mm, 69.6597 mm): NPTH pad of SW2
+
+** Found 9 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(158.5000 mm, 80.3000 mm): Track [gnd1] on F.Cu, length 4.7000 mm
+    @(160.9000 mm, 83.8200 mm): Pad 2 [gnd1] of R10 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(190.8331 mm, 73.1380 mm): Pad 1 [/PC0] of SW1 on B.Cu
+    @(189.6081 mm, 71.0163 mm): Pad 1 [/PC0] of SW1 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(175.2500 mm, 71.9500 mm): Pad 3 [vbat] of U1 on B.Cu
+    @(174.7500 mm, 71.9500 mm): Pad 4 [vbat] of U1 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(164.7500 mm, 82.6800 mm): Track [SCL] on B.Cu, length 0.1800 mm
+    @(163.5000 mm, 82.5000 mm): Pad 3 [SCL] of U3 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(159.8919 mm, 70.8891 mm): Pad 1 [/PC1] of SW2 on B.Cu
+    @(158.6669 mm, 73.0109 mm): Pad 1 [/PC1] of SW2 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(160.2262 mm, 91.1880 mm): Pad 1 [/PC2] of SW3 on B.Cu
+    @(159.0012 mm, 89.0663 mm): Pad 1 [/PC2] of SW3 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(189.2738 mm, 91.1880 mm): Pad 1 [/PC3] of SW4 on B.Cu
+    @(190.4988 mm, 89.0663 mm): Pad 1 [/PC3] of SW4 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(175.7500 mm, 71.9500 mm): Pad 2 [charge5v] of U1 on B.Cu
+    @(176.2500 mm, 71.9500 mm): Pad 1 [charge5v] of U1 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(182.7500 mm, 69.2500 mm): Pad 1 [charge5v] of F1 on B.Cu
+    @(177.9229 mm, 66.2271 mm): Track [charge5v] on B.Cu, length 1.8042 mm
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - PTH inside courtyard
+    - NPTH inside courtyard
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

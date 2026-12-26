@@ -1,0 +1,7 @@
+(version 1)
+(rule "SW1-SW4 pads and holes clearance"
+  (condition "A.memberOfFootprint('SW1') || B.memberOfFootprint('SW1') || A.memberOfFootprint('SW2') || B.memberOfFootprint('SW2') || A.memberOfFootprint('SW3') || B.memberOfFootprint('SW3') || A.memberOfFootprint('SW4') || B.memberOfFootprint('SW4')")
+  (constraint hole_clearance (min 0.004mm)))
+(rule "SW1-SW4 edge clearance"
+  (condition "A.memberOfFootprint('SW1') || B.memberOfFootprint('SW1') || A.memberOfFootprint('SW2') || B.memberOfFootprint('SW2') || A.memberOfFootprint('SW3') || B.memberOfFootprint('SW3') || A.memberOfFootprint('SW4') || B.memberOfFootprint('SW4')")
+  (constraint edge_clearance (min 0.25mm)))

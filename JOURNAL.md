@@ -3,7 +3,7 @@ title: "FossioLight"
 github: "https://github.com/ScriptoCodes/FossioLight"
 description: "This watch is a low-power LED Charlie-Plexed PCB mod of the Fossil JR1492."
 created_at: "2026-12-19"
-total_time: "TBD"
+total_time: "20"
 ---
 
 ### October 4, 2026
@@ -143,10 +143,9 @@ There is this issue where the KICAD wants me to bridge the two pads of the fuse 
 **Total time spent: 4h**
 
 ## December 27, 2026: Github Work
-### Timestamps: 12:00 12:20
+### Timestamps: 12:00 12:20 9:00 9:30
 - Made README more detailed and added some images
--
 
 ![alt text](images/image-5.png)
 
-**Total time spent: 4h**
+**Total time spent: 30m**

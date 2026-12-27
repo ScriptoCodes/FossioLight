@@ -18,6 +18,7 @@ Like most of my projects, this idea randomly formed in my head. I really need a 
 -  `PCB/`: actual Kicad files
     - `sorenianwatch.kicad_sch`: PCB schematic
     - `sorenianwatch.kicad_pcb`: PCBnew file
+    - `BOM.csv`: BOM files
     - `pcbway_production/`: Export files including Gerber, Centroid and more
         - This project is using JLCPCB, its just the the pcbway plug in makes it easy to export
 ## Usage

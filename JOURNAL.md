@@ -25,17 +25,17 @@ I selected the battery and watch shell.
 ### October 7, 2026
 Purchased a parts only Fossil Nate Stainless Steel from ebay.
 
-![alt text](image.png)
+![alt text](images/image.png)
 
 ### December 19, 2026 - Unlogged
 - Wrote `ledarranger.py`
     - Placing the all 53 LEDS by hand to form a 8 pattern is very tedious
     - `ledarranger.py` places 4 groups of LEDS in this pattern:
-        - <img src="image-11.png" width=40>
+        - <img src="images/image-11.png" width=40>
         - To make any number middle number is not needed so we can cut down on 2 LEDS
 - Decided how to charge watch
     - The fossil has a small opening through the side which can allow me
-![alt text](image-9.png)
+![alt text](images/image-9.png)
 **Total time spent: 6 hours**
 
 ***
@@ -46,7 +46,7 @@ Purchased a parts only Fossil Nate Stainless Steel from ebay.
 #### 2:00 PM to 3:23 PM
 - Organized files into folders Code and PCB
 - Created much of the `JOURNAL.md` and `README.md` you are reading (:
-![alt text](image-1.png)
+![alt text](images/image-1.png)
 
 
 ## December 20, 2026
@@ -56,7 +56,7 @@ Purchased a parts only Fossil Nate Stainless Steel from ebay.
 - Decided to merge VBAT and VCC1 nets
 - Aligned LEDS to be at the bottom
 
-![alt text](image-8.png)
+![alt text](images/image-8.png)
 
 **Total time spent: 20 mins**
 
@@ -68,10 +68,10 @@ Trace routing. Honestly, my trace routing probably could be more efficent. I am 
     - The CHRLY nets aren't neccessarly all in order. One CHRLY-1 net from an LED might be seperated by 10mm. To make things worse the LEDs and other traces block me from making a clear direct path
     - I had to do a complex network of vias and spaghetti routing
     - This image is pretty indicative of the problem:
-    <img src="image-0.png" width=200></img>
+    <img src="images/image-0.png" width=200></img>
 - Started fixing some of the DRC violations
 
-![alt text](image-3.png)
+![alt text](images/image-3.png)
 
 **Total time spent: 4h**
 
@@ -88,7 +88,7 @@ ALMOST DONE ROUTING PCB!!!!
     - In the center were almost like walls of traces that stoped me from viaing out to connect the pcs
     - I ended up having to restructure the traces to allow vias for pc1-pc3 to escape through the bottom. Then traces would connect from pc1-pc3 vias and route along the perimeter to reach the buttons rather than routing directly towards them
  
-![alt text](image-7.png)
+![alt text](images/image-7.png)
 
 **Total time spent: 5h**
 
@@ -106,7 +106,7 @@ ALMOST DONE ROUTING PCB!!!!
     -0201s are like impossible to assemble and not very durable, so I replaced them with bigger footprints like the 0402 and 0603 
 - Centered top and bottom leds
 - Settled on a 4 button layout to set timer settings and time shift
-![alt text](image-4.png)
+![alt text](images/image-4.png)
 
 **Total time spent: 3h**
 
@@ -124,7 +124,7 @@ There is this issue where the KICAD wants me to bridge the two pads of the fuse 
 - Resized all vias so they are 0.6mm diameter and 0.3mm hole
 - Started to model full PCB in onshape
     - Realized that PCB is too tall to fit in case most likely because of the JST footprint
-![alt text](image-6.png)
+![alt text](images/image-6.png)
 
 **Total time spent: 2h**
 
@@ -138,6 +138,15 @@ There is this issue where the KICAD wants me to bridge the two pads of the fuse 
     - I ended up settling for orange leds bc they contrast well against the blue tinted glass of the fossil
     - I wish someone could code a software that searches through JLCPCB parts more easily cuz I hate the JLCPCB
 
-![alt text](image-5.png)
+![alt text](images/image-5.png)
+
+**Total time spent: 4h**
+
+## December 27, 2026: Github Work
+### Timestamps: 12:00 12:20
+- Made README more detailed and added some images
+-
+
+![alt text](images/image-5.png)
 
 **Total time spent: 4h**

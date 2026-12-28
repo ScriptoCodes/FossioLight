@@ -35,12 +35,13 @@ Purchased a parts only Fossil Nate Stainless Steel from ebay.
         - To make any number middle number is not needed so we can cut down on 2 LEDS
 - Decided how to charge watch
     - The fossil has a small opening through the side which can allow me
+
 ![alt text](images/image-9.png)
+
 **Total time spent: 6 hours**
 
-***
+
 ***All logs past this point are real. Earlier entries were reconstructed using my ChatGPT conversation history. Before I found out about Hack Club, I was not documenting my development progress :(.***
-***
 
 ### December 19, 2026 - Logged
 ***Timestamps: 2:00 PM to 3:23 PM***

@@ -35,7 +35,7 @@ Purchased a parts only Fossil Nate Stainless Steel from ebay.
 
 ## December 19, 2026: Unlogged
 
-### Timestamps: 8:00 AM to 9 PM
+### Timestamps: 8:00 AM to 12 PM
 
 - Wrote `ledarranger.py`
   - Placing the all 53 LEDS by hand to form a 8 pattern is very tedious
@@ -47,7 +47,7 @@ Purchased a parts only Fossil Nate Stainless Steel from ebay.
 
 ![alt text](images/image-9.png)
 
-**Total time spent: 6 hours**
+**Total time spent: 4 hours**
 
 ***All logs past this point are real. Earlier entries were reconstructed using my ChatGPT conversation history. Before I found out about Hack Club, I was not documenting my development progress :( .***
 

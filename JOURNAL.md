@@ -3,7 +3,7 @@ title: "FossioLight"
 github: "https://github.com/ScriptoCodes/FossioLight"
 description: "This watch is a low-power LED Charlie-Plexed PCB mod of the Fossil JR1492."
 created_at: "2026-12-19"
-total_time: "21"
+total_time: "25.33"
 ---
 
 ### October 4, 2026
@@ -43,14 +43,16 @@ Purchased a parts only Fossil Nate Stainless Steel from ebay.
 ***
 
 ### December 19, 2026 - Logged
-#### 2:00 PM to 3:23 PM
+***Timestamps: 2:00 PM to 3:23 PM***
+
 - Organized files into folders Code and PCB
 - Created much of the `JOURNAL.md` and `README.md` you are reading (:
 ![alt text](images/image-1.png)
 
 
 ## December 20, 2026
-### Timestamps: 6:00 PM to 6:19 PM
+***Timestamps: 6:00 PM to 6:19 PM***
+
 - Started working on some of the power tracks
 - Rearranged power capacitors
 - Decided to merge VBAT and VCC1 nets
@@ -61,7 +63,8 @@ Purchased a parts only Fossil Nate Stainless Steel from ebay.
 **Total time spent: 20 mins**
 
 ## December 22, 2026: Routing CHRLY traces
-### Timestamps: 3:52 4:09 4:40 5:13 6:06 7:30
+***Timestamps: 3:52 4:09 4:40 5:13 6:06 7:30***
+
 Trace routing. Honestly, my trace routing probably could be more efficent. I am slightly concerned about trace length and proximity, but it will probably be fine.
 - Finished routing rv3082-c7
 - Finished routing ALL CHRLY traces
@@ -76,7 +79,8 @@ Trace routing. Honestly, my trace routing probably could be more efficent. I am 
 **Total time spent: 4h**
 
 ## December 23, 2026: Routing and Fixes
-### Timestamps: 12:39 2:28 8:34 8:56
+***Timestamps: 12:39 2:28 8:34 8:56***
+
 ALMOST DONE ROUTING PCB!!!!
 - Added a data pad for the attiny
 - Fixed the decoupling capacitor between the rtc and power.
@@ -93,7 +97,8 @@ ALMOST DONE ROUTING PCB!!!!
 **Total time spent: 5h**
 
 ## December 24, 2026: Main PCB Debugging
-### Timestamps: 11:00 12:20 2:04
+***Timestamps: 11:00 12:20 2:04***
+
 - Routed i2c pull up resistors
 - Added silkscreen visuals
 - Added resetable fuse
@@ -111,7 +116,8 @@ ALMOST DONE ROUTING PCB!!!!
 **Total time spent: 3h**
 
 ## December 25, 2026: PCB Finalization 1
-### Timestamps: 6:22, 7:11 to 8:30
+***Timestamps: 6:22, 7:11 to 8:30***
+
 There is this issue where the KICAD wants me to bridge the two pads of the fuse because they end up being on the same trace
 - Fixed fuse issue by making a new trace called fuseout
 - Synced schematic and footprints
@@ -129,7 +135,8 @@ There is this issue where the KICAD wants me to bridge the two pads of the fuse 
 **Total time spent: 2h**
 
 ## December 26, 2026: PCB Finalization 2
-### Timestamps: 3:37 PM 4:54 5:14 6:30 7:41
+***Timestamps: 3:37 PM 4:54 5:14 6:30 7:41***
+
 - Replaced JST
     - My old JST was way too big and was vertical. I found a new horizontal JST for LiPOs that was appropriate
     - Updated PCB models to include new JST
@@ -143,7 +150,8 @@ There is this issue where the KICAD wants me to bridge the two pads of the fuse 
 **Total time spent: 4h**
 
 ## December 27, 2026: Github Work
-### Timestamps: 12:00 12:20 9:00 9:30
+***Timestamps: 12:00 12:20 9:00 9:30***
+
 - Made README more detailed and added some images
 - Decided on the button schema to actually interact with watch
 ![alt text](images/diagram.jpg)
@@ -151,7 +159,8 @@ There is this issue where the KICAD wants me to bridge the two pads of the fuse 
 **Total time spent: 1h**
 
 ## December 28, 2026: JLCPCB Battle
-### Timestamps: 9:00 9:27
+***Timestamps: 9:00 9:27***
+
 - Got JLCPCB to correctly proccess my CSV
     - I kept uploading the wrong BOM because I added the Part Number in the symbols editor instead of the normal way
     - I used this plug to export for PCBWAY but it turned out it generates the wrong output for JLCPCB

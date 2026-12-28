@@ -49,7 +49,7 @@ Purchased a parts only Fossil Nate Stainless Steel from ebay.
 - Organized files into folders Code and PCB
 - Created much of the `JOURNAL.md` and `README.md` you are reading (:
 ![alt text](images/image-1.png)
-
+**Total time spent: 1.5 hours**
 
 ## December 20, 2026
 ***Timestamps: 6:00 PM to 6:19 PM***

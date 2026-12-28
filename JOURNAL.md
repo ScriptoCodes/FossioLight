@@ -3,7 +3,7 @@ title: "FossioLight"
 github: "https://github.com/ScriptoCodes/FossioLight"
 description: "This watch is a low-power LED Charlie-Plexed PCB mod of the Fossil JR1492."
 created_at: "2026-12-19"
-total_time: "20"
+total_time: "21"
 ---
 
 ### October 4, 2026
@@ -145,7 +145,19 @@ There is this issue where the KICAD wants me to bridge the two pads of the fuse 
 ## December 27, 2026: Github Work
 ### Timestamps: 12:00 12:20 9:00 9:30
 - Made README more detailed and added some images
+- Decided on the button schema to actually interact with watch
+![alt text](images/diagram.jpg)
 
-![alt text](images/image-5.png)
+**Total time spent: 1h**
+
+## December 28, 2026: JLCPCB Battle
+### Timestamps: 9:00 9:27
+- Got JLCPCB to correctly proccess my CSV
+    - I kept uploading the wrong BOM because I added the Part Number in the symbols editor instead of the normal way
+    - I used this plug to export for PCBWAY but it turned out it generates the wrong output for JLCPCB
+    - My component placement kept getting screwed up because JLCPCB proccess pick and place weirdly. 
+    - I had to get a seperate JLCPCB plug in to export properly
+
+![alt text](images/image-14.png)
 
 **Total time spent: 30m**

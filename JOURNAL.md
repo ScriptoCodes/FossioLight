@@ -49,12 +49,12 @@ Purchased a parts only Fossil Nate Stainless Steel from ebay.
 
 **Total time spent: 4 hours**
 
-***All logs past this point are real. Earlier entries were reconstructed using my ChatGPT conversation history. Before I found out about Hack Club, I was not documenting my development progress :( .***
+
 
 ## December 19, 2026: Logged
 
 ### Timestamps: 2:00 PM to 3:23 PM
-
+**All logs past this point are real. Earlier entries were reconstructed using my ChatGPT conversation history. Before I found out about Hack Club, I was not documenting my development progress :( .**
 - Organized files into folders Code and PCB
 - Created much of the `JOURNAL.md` and `README.md` you are reading (:
 

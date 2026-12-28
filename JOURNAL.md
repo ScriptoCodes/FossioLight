@@ -43,7 +43,7 @@ Purchased a parts only Fossil Nate Stainless Steel from ebay.
     - <img src="images/image-11.png" width=40>
     - To make any number middle number is not needed so we can cut down on 2 LEDS
 - Decided how to charge watch
-  - The fossil has a small opening through the side which can allow me
+  - The fossil has a small opening through the side which can allow me to insert a dupont cable through it
 
 ![alt text](images/image-9.png)
 

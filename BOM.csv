@@ -1,4 +1,4 @@
-"Reference","Value","DNP","Exclude from BOM","Exclude from Board","Footprint","Datasheet","Sim.Pins","Description","Qty","JLCPCB Part #",Unit Cost,"Line Total",Link
+"Reference","Value","DNP","Exclude from BOM","Exclude from Board","Footprint","Datasheet","Sim.Pins","Description","Qty","JLCPCB Part #",Unit Cost,"Total",Link
 "SW1,SW2,SW3,SW4","SW_Push","","","","Button_Switch_SMD:SW_Push_1P1T-MP_NO_Horizontal_Alps_SKRTLAE010","","","Push button switch, generic, two pins","4","C110293",0.1437,"0.5748",https://jlcpcb.com/parts/componentSearch?searchTxt=C110293
 "U3","RV-3028-C7","","","","Package_SON:MicroCrystal_C7_SON-8_1.5x3.2mm_P0.9mm","","","Realtime Clock/Calendar I2C Interface, Extreme Low Power, 1.1 V to 5.5 V, MicroCrystal C7","1","C3019759",3.6174,"3.6174",https://jlcpcb.com/parts/componentSearch?searchTxt=C3019759
 "U1","MCP73831-2-MC","","","","Package_DFN_QFN:DFN-8-1EP_3x2mm_P0.5mm_EP1.7x1.4mm","","","Single cell, Li-Ion/Li-Po charge management controller, 4.20V, Tri-State Status Output, in DFN-8 package","1","C411870",0.9820,"0.9820",https://jlcpcb.com/parts/componentSearch?searchTxt=C411870

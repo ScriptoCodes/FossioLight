@@ -13,7 +13,4 @@
 "R3,R4,R5,R6,R7,R8,R9,R13","680","","","","Resistor_SMD:R_0603_1608Metric","Resistor","8","C23228",0.0002125,"0.0017",https://jlcpcb.com/parts/componentSearch?searchTxt=C23228
 "C1,C2","4.7uf","","","","Capacitor_SMD:C_0603_1608Metric","Unpolarized capacitor","2","C1705",0.0039,"0.0078",https://jlcpcb.com/parts/componentSearch?searchTxt=C1705
 "C3,C4","100nf","","","","Capacitor_SMD:C_0603_1608Metric","Unpolarized capacitor","2","C15725",0.0035,"0.0070",https://jlcpcb.com/parts/componentSearch?searchTxt=C15725
-"","","","","","","","","",,"",
-"","","","","","","","","","","",
-""
-"","","","","","","","","","","",
+"Total Cost","","","","","","","83","","","8.5837",""

@@ -33,17 +33,35 @@ Purchased a parts only Fossil Nate Stainless Steel from ebay.
 
 ![alt text](images/image.png)
 
-## December 19, 2026: Unlogged
+## December 18, 2026
 
-### Timestamps: 8:00 AM to 12 PM
+### Timestamps: 4:16 PM to 9:30 PM
 
+After a while of school, I decided to touch the project again. During this session I finished most of the PCB schematic.
+- SPENT AN HOUR DEBUGGING ON HOW TO REMOVE THE DAMN LED SILKSCREEN
+- Recovered `charlieplexxer.py` 
 - Wrote `ledarranger.py`
   - Placing the all 53 LEDS by hand to form a 8 pattern is very tedious
   - `ledarranger.py` places 4 groups of LEDS in this pattern:
     - <img src="images/image-11.png" width=40>
     - To make any number middle number is not needed so we can cut down on 2 LEDS
+- Fixed various floating connectings
+
+
+
+## December 19, 2026: Unlogged
+
+### Timestamps: 9:00 AM to 2 PM
+
 - Decided how to charge watch
   - The fossil has a small opening through the side which can allow me to insert a dupont cable through it
+- Added pullup resistors to i2c and ics
+- Created a project github
+- Edited `ledarranger` to generate LEDs in portrait orientation instead of landscape to save space
+- Determined the precise physical layout of the fossil watch
+    - Took a picture of the watch loaded into onshape and constructed a schematic with the spacings of the side buttons.
+- Completed part of the led trace routing and vias
+- Found and placed vertical push button footprints for the PCB sides
 
 ![alt text](images/image-9.png)
 

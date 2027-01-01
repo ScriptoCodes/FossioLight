@@ -3,7 +3,7 @@ title: "FossioLight"
 github: "https://github.com/ScriptoCodes/FossioLight"
 description: "This watch is a low-power LED Charlie-Plexed PCB mod of the Fossil JR1492."
 created_at: "2026-12-19"
-total_time: "25.33"
+total_time: "31.33"
 ---
 
 ## October 4, 2026
@@ -46,6 +46,9 @@ After a while of school, I decided to touch the project again. During this sessi
     - <img src="images/image-11.png" width=40>
     - To make any number middle number is not needed so we can cut down on 2 LEDS
 - Fixed various floating connectings
+
+
+**Total time spent: 5 hours**
 
 
 
